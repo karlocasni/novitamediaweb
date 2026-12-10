@@ -627,3 +627,10 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 @media (max-width: 767px) {
   .footer { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
 }
+
+/* header at 1024–1199 */
+.nav a, .header__actions .btn { white-space: nowrap; }
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .nav { gap: 20px; }
+  .header__actions .btn--ghost { display: none; }
+}
