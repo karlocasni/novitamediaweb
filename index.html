@@ -114,7 +114,7 @@
           </a>
         </div>
       </div>
-      <figure class="hero__visual" style="margin:0">
+      <figure class="hero__visual">
         <div class="tv" data-tv-loop aria-hidden="true">
           <div class="tv__screen">
             <div class="tv__prog">
@@ -138,10 +138,10 @@
     </div>
 
     <dl class="stats">
-      <div class="stat"><dt class="sr-only">Lokacija u mreži</dt><dd style="margin:0"><b>1000+</b><span>lokacija u mreži</span></dd></div>
-      <div class="stat"><dt class="sr-only">Tržišta</dt><dd style="margin:0"><b>3</b><span>tržišta u regiji</span></dd></div>
-      <div class="stat"><dt class="sr-only">Praćenje</dt><dd style="margin:0"><b>Real-time</b><span>praćenje prikaza</span></dd></div>
-      <div class="stat"><dt class="sr-only">Certifikat</dt><dd style="margin:0"><b>ISO 9001</b><span>certificirana kvaliteta</span></dd></div>
+      <div class="stat"><dt class="sr-only">Lokacija u mreži</dt><dd><b>1000+</b><span>lokacija u mreži</span></dd></div>
+      <div class="stat"><dt class="sr-only">Tržišta</dt><dd><b>3</b><span>tržišta u regiji</span></dd></div>
+      <div class="stat"><dt class="sr-only">Praćenje</dt><dd><b>Real-time</b><span>praćenje prikaza</span></dd></div>
+      <div class="stat"><dt class="sr-only">Certifikat</dt><dd><b>ISO 9001</b><span>certificirana kvaliteta</span></dd></div>
     </dl>
   </div>
 </section>
@@ -150,18 +150,12 @@
 <section class="section" id="oglasavanje" aria-labelledby="ads-title">
   <div class="container">
     <div class="ads__grid">
-      <div>
+      <div class="ads__intro">
         <span class="kicker">Za brendove i agencije</span>
         <h2 class="h2" id="ads-title">Vaša reklama uz TV program koji publika već gleda.</h2>
-        <p class="lead muted" style="margin-top:18px">L-Banner zauzima bočnu i donju zonu ekrana. Program ostaje vidljiv, zvuk se ne prekida, a vaša poruka je u vidnom polju gostiju dok gledaju utakmicu ili vijesti.</p>
-        <ul class="values" style="margin-top:32px">
-          <li><b>Precizno targetiranje</b><span>Birate grad, vrstu objekta i konkretne lokacije: kafiće, restorane, hotele, benzinske postaje, trgovine.</span></li>
-          <li><b>Mjerljivi rezultati</b><span>Izvješća s potvrđenim prikazima, vremenom emitiranja i popisom lokacija.</span></li>
-          <li><b>Fleksibilne kampanje</b><span>Termine, datume i materijale mijenjamo na daljinu, u dogovoru s vama.</span></li>
-          <li><b>Ekskluzivitet u vašoj kategoriji</b><span>Po dogovoru, bez konkurencije iz vaše djelatnosti na istim ekranima.</span></li>
-        </ul>
+        <p class="lead muted">L-Banner zauzima bočnu i donju zonu ekrana. Program ostaje vidljiv, zvuk se ne prekida, a vaša poruka je u vidnom polju gostiju dok gledaju utakmicu ili vijesti.</p>
       </div>
-      <figure class="diagram" style="margin:0">
+      <figure class="diagram">
         <div class="tv is-l" aria-hidden="true">
           <div class="tv__screen">
             <div class="tv__prog">
@@ -184,6 +178,12 @@
         </ul>
       </figure>
     </div>
+    <ul class="values">
+      <li><b>Precizno targetiranje</b><span>Birate grad, vrstu objekta i konkretne lokacije: kafiće, restorane, hotele, benzinske postaje, trgovine.</span></li>
+      <li><b>Mjerljivi rezultati</b><span>Izvješća s potvrđenim prikazima, vremenom emitiranja i popisom lokacija.</span></li>
+      <li><b>Fleksibilne kampanje</b><span>Termine, datume i materijale mijenjamo na daljinu, u dogovoru s vama.</span></li>
+      <li><b>Ekskluzivitet u kategoriji</b><span>Po dogovoru, bez konkurencije iz vaše djelatnosti na istim ekranima.</span></li>
+    </ul>
 
     <div class="pkgs">
       <div class="pkgs__title">
@@ -191,21 +191,23 @@
         <p class="small muted">Trajanje, lokacije i cijena su po dogovoru.</p>
       </div>
 
-      <table class="ptable">
-        <thead>
-          <tr><th scope="col"><span class="sr-only">Stavka</span></th><th scope="col">Gradska</th><th scope="col">Nacionalna</th><th scope="col">Regionalna</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">Obuhvat</th><td>Jedan grad po izboru</td><td>Više gradova u Hrvatskoj</td><td>Hrvatska, Srbija i Crna Gora</td></tr>
-          <tr><th scope="row">Lokacije</th><td>Odabir vrste objekata i konkretnih lokacija</td><td>Odabir gradova, vrsta objekata i lokacija</td><td>Prilagođen izbor gradova i lokacija iz cijele mreže</td></tr>
-          <tr><th scope="row">Trajanje</th><td>Po dogovoru</td><td>Po dogovoru</td><td>Po dogovoru</td></tr>
-          <tr><th scope="row">Praćenje</th><td>Izvješće o prikazima</td><td>Centralizirano praćenje svih gradova</td><td>Izvješća po tržištu i lokaciji</td></tr>
-          <tr><th scope="row"><span class="sr-only">Akcija</span></th>
-            <td><a class="link" href="?interes=oglasavanje#kontakt" data-interes="oglasavanje">Zatraži ponudu</a></td>
-            <td><a class="link" href="?interes=oglasavanje#kontakt" data-interes="oglasavanje">Zatraži ponudu</a></td>
-            <td><a class="link" href="?interes=oglasavanje#kontakt" data-interes="oglasavanje">Zatraži ponudu</a></td></tr>
-        </tbody>
-      </table>
+      <div class="pcards">
+        <article class="pcard">
+          <h4>Gradska</h4>
+          <dl><div><dt>Obuhvat</dt><dd>Jedan grad po izboru</dd></div><div><dt>Lokacije</dt><dd>Odabir vrste objekata i konkretnih lokacija</dd></div><div><dt>Praćenje</dt><dd>Izvješće o prikazima</dd></div></dl>
+          <a class="btn" href="?interes=oglasavanje#kontakt" data-interes="oglasavanje">Zatraži ponudu</a>
+        </article>
+        <article class="pcard pcard--main">
+          <h4>Nacionalna</h4>
+          <dl><div><dt>Obuhvat</dt><dd>Više gradova u Hrvatskoj</dd></div><div><dt>Lokacije</dt><dd>Odabir gradova, vrsta objekata i lokacija</dd></div><div><dt>Praćenje</dt><dd>Centralizirano praćenje svih gradova</dd></div></dl>
+          <a class="btn" href="?interes=oglasavanje#kontakt" data-interes="oglasavanje">Zatraži ponudu</a>
+        </article>
+        <article class="pcard">
+          <h4>Regionalna</h4>
+          <dl><div><dt>Obuhvat</dt><dd>Hrvatska, Srbija i Crna Gora</dd></div><div><dt>Lokacije</dt><dd>Prilagođen izbor gradova i lokacija iz cijele mreže</dd></div><div><dt>Praćenje</dt><dd>Izvješća po tržištu i lokaciji</dd></div></dl>
+          <a class="btn" href="?interes=oglasavanje#kontakt" data-interes="oglasavanje">Zatraži ponudu</a>
+        </article>
+      </div>
 
       <div class="pkgs__mobile" data-seg-group>
         <div class="seg" role="tablist" aria-label="Opseg kampanje">
@@ -238,7 +240,7 @@
   <div class="container net__grid">
     <div>
       <h2 class="h2" id="net-title">Mreža u tri države.</h2>
-      <p class="lead muted" style="margin-top:18px">Više od 1000 objekata u kojima ljudi sjede, gledaju i ostaju: od kafića i sportskih barova do hotela i benzinskih postaja.</p>
+      <p class="lead muted">Više od 1000 objekata u kojima ljudi sjede, gledaju i ostaju: od kafića i sportskih barova do hotela i benzinskih postaja.</p>
       <div class="countries">
         <div class="country country--hr"><b>Hrvatska</b><span>Zagreb i ostali veći gradovi, ugostiteljstvo i maloprodaja</span></div>
         <div class="country"><b>Srbija</b><span>Beograd, Novi Sad, Niš i regionalni centri</span></div>
@@ -251,7 +253,7 @@
         <a class="btn btn--ghost" href="?interes=oglasavanje#kontakt" data-interes="oglasavanje" data-msg="Molim popis lokacija i interaktivnu kartu mreže.">Zatraži popis lokacija i kartu</a>
       </div>
     </div>
-    <figure class="net__photo" style="margin:0">
+    <figure class="net__photo">
       <picture>
         <source media="(min-width: 768px)" srcset="assets/img/venue-1600.webp">
         <img src="assets/img/venue-800.webp" alt="Sportski bar s velikim televizorom na kojem se uz utakmicu prikazuje L-Banner" width="1600" height="900" loading="lazy">
@@ -287,7 +289,7 @@
         </div>
         <p class="partner__fine">Učestalost L-Bannera je po dogovoru. Reklame vaše konkurencije ne prikazujemo, a možete isključiti i kategorije koje ne želite, npr. kladionice.</p>
       </div>
-      <figure class="partner__tv" style="margin:0">
+      <figure class="partner__tv">
         <div class="tv" data-tv-loop data-tv-delay="1800" aria-hidden="true">
           <div class="tv__screen">
             <div class="tv__prog">
@@ -373,7 +375,7 @@
 </section>
 
 <!-- ================= PRIMJERI ================= -->
-<section class="section gallery" id="primjeri" aria-labelledby="gal-title">
+<section class="section gallery dark" id="primjeri" aria-labelledby="gal-title">
   <div class="container">
     <div class="head">
       <span class="kicker">Primjeri</span>
@@ -384,7 +386,7 @@
     <div class="chips-wrap"><div class="chips" data-gal-chips aria-label="Djelatnosti"></div></div>
 
     <div class="gal__stage">
-      <figure style="margin:0">
+      <figure class="gal__screen">
         <div class="tv"><div class="tv__screen"><div class="tv__prog" data-gal-screen aria-live="polite"></div></div></div>
         <p class="gal__note">Ilustrativni prikaz. Sadržaj se prilagođava vašem vizualnom identitetu.</p>
       </figure>
@@ -402,6 +404,7 @@
     <div class="svc">
       <article>
         <img src="assets/img/turnkey.webp" alt="Montaža televizora i uređaja u ugostiteljskom objektu" width="1086" height="724" loading="lazy">
+        <div class="svc__body">
         <h3 class="h3">Oprema i instalacija ključ u ruke</h3>
         <p>Za partnerske objekte bez troška. Dolazimo, postavljamo i brinemo da radi.</p>
         <ul class="dash">
@@ -410,9 +413,11 @@
           <li>Montaža, spajanje i postavke</li>
           <li>Obuka, praćenje i tehnička podrška</li>
         </ul>
+        </div>
       </article>
       <article>
         <img src="assets/img/creative.webp" alt="Dizajn digitalnog menija i reklamnih vizuala" width="1086" height="724" loading="lazy">
+        <div class="svc__body">
         <h3 class="h3">Kreativna produkcija</h3>
         <p>Za brendove izrađujemo L-Banner vizuale, a za objekte sadržaj za njihove ekrane.</p>
         <ul class="dash">
@@ -421,6 +426,7 @@
           <li>Digitalni meniji, cjenici i akcije</li>
           <li>Prilagodba sadržaja formatu ekrana</li>
         </ul>
+        </div>
       </article>
     </div>
   </div>
@@ -449,7 +455,7 @@
     <div class="faq__intro">
       <h2 class="h2" id="faq-title">Česta pitanja</h2>
       <p>Niste našli odgovor? Javite nam se, odgovaramo isti dan.</p>
-      <a class="link" href="#kontakt">Pošalji pitanje</a>
+      <a class="btn btn--primary" href="#kontakt">Pošalji pitanje</a>
     </div>
     <div class="qa">
       <details><summary>Prekida li L-Banner TV program?</summary><p>Ne. TV sadržaj ostaje vidljiv, a reklama zauzima bočnu i donju zonu ekrana. Zvuk se ne prekida.</p></details>

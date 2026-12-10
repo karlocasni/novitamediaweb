@@ -78,7 +78,7 @@
       screenEl.innerHTML = screenHTML(it);
       screenEl.setAttribute("aria-label", `Primjer ekrana: ${it.chip}`);
       capEl.innerHTML = `<h3 class="h3">${esc(it.chip)}</h3><p>${esc(it.desc)}</p>
-        <a class="link" href="?interes=partnerstvo#kontakt" data-interes="partnerstvo" data-msg="Zanima me ekran za djelatnost: ${esc(it.chip)}.">Želim ovo za svoj objekt</a>`;
+        <a class="btn btn--primary" href="?interes=partnerstvo#kontakt" data-interes="partnerstvo" data-msg="Zanima me ekran za djelatnost: ${esc(it.chip)}.">Želim ovo za svoj objekt</a>`;
     };
     const old = screenEl.querySelector(".gscreen");
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
